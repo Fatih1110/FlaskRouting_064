@@ -18,3 +18,5 @@ def login():
       user = request.args.get('nm')
       return redirect(url_for('success',name = user))
 
+if __name__ == '__main__':
+    app.run(debug = True)
